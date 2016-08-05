@@ -7,4 +7,4 @@
 
 - 13쪽 중간 : **한 번** 이상 -> **두 번** 이상
 
-- 74쪽 코드 7줄: older == girl" -> older == "girl"
+- 74쪽 코드 7줄: older == girl" -> older == **"**girl"
