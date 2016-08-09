@@ -1,6 +1,14 @@
 "밑바닥부터 시작하는 데이터 사이언스"의 정오표입니다. 책에서 틀린 부분을 발견하시면 이 곳에 추가해주세요!
 (예시: `5쪽 11줄: 데이터 과학 -> 데이터 사이언스`)
 
+- 5쪽 코드 가장 아래에 정렬하는 곳 (참고로  Python 3.5.2)
+
+```Python
+def sort_by_numFriend(users):
+    num_friends_by_id = [(user["id"], number_of_friends(user)) for user in users]
+    return sorted(num_friends_by_id, key = lambda num_friend : num_friend[1], reverse=True)
+```
+
 - 7쪽 코드 주석 : # **그중에서** 자신과 -> # **사용자** 자신과
 
 - 7쪽 코드 주석 : # 사용자의 **친구가 아닌 사람은** 제외 -> # 사용자의 **친구는** 제외
@@ -8,3 +16,4 @@
 - 13쪽 중간 : **한 번** 이상 -> **두 번** 이상
 
 - 74쪽 코드 7줄: older == girl" -> older == **"**girl"
+
