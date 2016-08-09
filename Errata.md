@@ -9,6 +9,15 @@ def sort_by_numFriend(users):
     return sorted(num_friends_by_id, key = lambda num_friend : num_friend[1], reverse=True)
 ```
 
+- 6쪽 아래 예제코드 for문의 위치를 서로 바꿔줘야 실행이 됩니다.
+
+```Python
+def friends_of_friend_ids(user):
+    return [foaf["id"]
+            for friend in user["friends"]
+            for foaf in friend["friends"]]
+```
+
 - 7쪽 코드 주석 : # **그중에서** 자신과 -> # **사용자** 자신과
 
 - 7쪽 코드 주석 : # 사용자의 **친구가 아닌 사람은** 제외 -> # 사용자의 **친구는** 제외
