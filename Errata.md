@@ -26,3 +26,4 @@ def friends_of_friend_ids(user):
 
 - 74쪽 코드 7줄: older == girl" -> older == **"**girl"
 
+- 144쪽 아래서 10줄: 준 지도 학습(super-vised learning) -> **semi**supervised learning
