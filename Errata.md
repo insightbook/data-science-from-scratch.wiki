@@ -22,6 +22,26 @@ def friends_of_friend_ids(user):
 
 - 7쪽 코드 주석 : # 사용자의 **친구가 아닌 사람은** 제외 -> # 사용자의 **친구는** 제외
 
+- 9쪽 코드 
+
+책의 잘못된 코드
+```Python
+def most_common_interests_with(user):
+    return Counter(interested_user_id
+        for interest in interests_by_user_id[user["id"]]
+        for interested_user_id in user_ids_by_interest[interest]
+        if interested_user_id != user["id"])
+```
+
+수정될 코드
+```Python
+def most_common_interests_with(user_id):
+    return Counter(interested_user_id
+        for interest in interests_by_user_id[user_id]
+        for interested_user_id in user_ids_by_interest[interest]
+        if interested_user_id != user["id"])
+```
+
 - 13쪽 중간 : **한 번** 이상 -> **두 번** 이상
 
 - 74쪽 코드 7줄: older == girl" -> older == **"**girl"
