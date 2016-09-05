@@ -47,3 +47,8 @@ def most_common_interests_with(user_id):
 - 74쪽 코드 7줄: older == girl" -> older == **"**girl"
 
 - 144쪽 아래서 10줄: 준 지도 학습(super-vised learning) -> **semi**supervised learning
+
+- 189~191쪽 여러군데: 패널티 -> 페널티
+
+- 190쪽 아래서 5줄: 정규화 -> regularization 
+189쪽 주석에서 nomalization만 정규화로 번역하고 regularization은 원어대로 쓰기로 하였는데, 여기서만 정규화로 표기하고 있음
