@@ -44,6 +44,8 @@ def most_common_interests_with(user_id):
 
 - 13쪽 중간 : **한 번** 이상 -> **두 번** 이상
 
+- 58쪽 위에서 5줄: friendships[0][8] == 1 -> friendships[0][8] == 0
+
 - 74쪽 코드 7줄: older == girl" -> older == **"**girl"
 
 - 144쪽 아래서 10줄: 준 지도 학습(super-vised learning) -> **semi**supervised learning
