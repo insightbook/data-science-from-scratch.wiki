@@ -3,7 +3,11 @@
 
 ### 3판
 
+- 정오사항 없음
+
 ### 2판
+
+- 정오사항 없음
 
 ### 초판
 
@@ -37,7 +41,7 @@
 
 - 102쪽 2번째 코드 밑에서 7번째 줄: 새로운 최솟값을 찾아다면 -> 새로운 최솟값을 찾았다면
 
-- 144쪽 아래서 10줄: 준 지도 학습(super-vised learning) -> **semi**supervised learning
+- 144쪽 아래서 10줄: 준 지도 학습(super-vised learning) -> **semi**-supervised learning
 
 - 189~191쪽 여러군데: 패널티 -> 페널티
 
