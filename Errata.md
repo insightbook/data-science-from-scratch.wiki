@@ -25,7 +25,7 @@
         return Counter(interested_user_id
             for interest in interests_by_user_id[user_id]
             for interested_user_id in user_ids_by_interest[interest]
-            if interested_user_id != user["id"])
+            if interested_user_id != user_id)
     ```
 - 74쪽 코드 7줄: `older == girl"` -> `older == "girl"`
 - 102쪽 2번째 코드 밑에서 7번째 줄: 새로운 최솟값을 찾아다면 -> 새로운 최솟값을 찾았다면
