@@ -57,6 +57,8 @@
             if interested_user_id != user["id"])
     ```
 - 13쪽 중간 : **한 번** 이상 -> **두 번** 이상
+- 54쪽 코드 7줄 : return scala_multiply(1/n, vector_sum(vectors)) -> return scala_multiply(1.0/n, vector_sum(vectors))
+                 (n 은 자연수인데, 예를들어 n이 3이면 1/n은 1/3 이 아니라 0이 된다. 따라서 1/n 이 아니라 1.0/n 을 해야한다.)
 - 74쪽 코드 7줄: `older == girl"` -> `older == "girl"`
 - 102쪽 2번째 코드 밑에서 7번째 줄: 새로운 최솟값을 찾아다면 -> 새로운 최솟값을 찾았다면
 - 144쪽 아래서 10줄: 준 지도 학습(super-vised learning) -> **semi**-supervised learning
